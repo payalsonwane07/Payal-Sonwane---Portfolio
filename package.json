@@ -1,7 +1,7 @@
 {
   "name": "payal-sonwane-portfolio",
   "version": "1.0.0",
-  "description": "Payal Sonwane AI Automation Portfolio",
+  "description": "Payal Sonwane GenAI Engineer Portfolio",
   "private": true,
   "scripts": {
     "dev": "npx --yes serve . -l 3000",

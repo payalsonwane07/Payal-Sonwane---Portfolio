@@ -1,6 +1,6 @@
-# Payal Sonwane — AI Automation Portfolio
+# Payal Sonwane — GenAI Engineer Portfolio
 
-A professional static portfolio for **Payal Sonwane**, Electrical Engineering graduate focused on AI automation, Python, data workflows, and practical business tools.
+A professional static portfolio for **Payal Sonwane**, Electrical Engineering graduate focused on GenAI, RAG, AI agents, Python, and practical business tools.
 
 **Live site (after GitHub Pages):** `https://payalsonwane07.github.io/Payal-Sonwane---Portfolio/`
 
@@ -12,7 +12,7 @@ A professional static portfolio for **Payal Sonwane**, Electrical Engineering gr
 |------|-------------|
 | `index.html` | Home — hero, stats, skills |
 | `about.html` | About — bio, timeline, skill bars |
-| `projects.html` | Six automation projects with filters |
+| `projects.html` | Six GenAI and automation projects with filters |
 | `contact.html` | Contact details + Supabase contact form |
 | `styles.css` | Shared styles (dark/light theme, animations) |
 | `script.js` | Navigation, theme toggle, form, scroll effects |
